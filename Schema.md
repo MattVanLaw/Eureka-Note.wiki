@@ -49,7 +49,7 @@
 |created_at| datetime | not null|
 |updated_at| datetime | not null|
 
-## `Share`
+## `Shares`
 |Column Name|Data type|Description|
 |-----------|---------|-----------|
 |id      | integer | primary key, not null    |
