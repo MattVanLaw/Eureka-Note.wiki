@@ -20,7 +20,7 @@
       1: {
         id: 1,
         title: "1337 Hax",
-        body: "ctrl + f4",
+        body: "ctrl + alt + f4",
         authorId: 1,
         notebookId: 4,
         tagsIds: [1, 2]
