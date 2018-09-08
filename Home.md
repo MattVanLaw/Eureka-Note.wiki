@@ -1,7 +1,7 @@
 Welcome to the evernote-clone wiki!
 
-# **MTNote Design Documents**
-MTNote Live
+# **Eureka!Note Design Documents**
+Eureka!Note Live
 
 * [MVP List](https://github.com/MattVanLaw/evernote-clone/wiki/MVP-List)
 * [Database Schema](https://github.com/MattVanLaw/evernote-clone/wiki/Schema)
