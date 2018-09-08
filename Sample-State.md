@@ -3,41 +3,43 @@
 {
   entities: {
     users: {
-      42: {
-        id: 42,
+      1: {
+        id: 1,
         username: "John Milton",
         email: "ridingwiththedevil@optonline.net",
         imgUrl: "#"
       }
-      100: {
-        id: 100,
+      2: {
+        id: 2,
         username: "Mary Shelley",
         email: "frankenfine@tinder.com",
         imgUrl: "#"
       }
     },
     notes: {
-      1337: {
-        id: 1337,
+      1: {
+        id: 1,
         title: "1337 Hax",
-        authorID: 1337,
-        notebook_id: 4
+        body: "ctrl + f4",
+        authorId: 1,
+        notebookId: 4,
+        tagsIds: [1, 2]
       }
     },
     notebooks: {
-      22: {
-        id: 22,
+      4: {
+        id: 4,
         title: "Motivational Excerpts",
-        authorID: 7,
+        authorId: 7,
       }
     },
     tags: {
-      0: {
-        id: 0,
-        name: "quote"
-      },
       1: {
         id: 1,
+        name: "quote"
+      },
+      2: {
+        id: 2,
         name: "beefy excerpt"
       }
     }
@@ -48,7 +50,7 @@
   errors: {
     login: ["Required data missing"]
   },
-  session: { currentUserId: 0 }
+  session: { currentUserId: 1 }
 }
 
 ```
