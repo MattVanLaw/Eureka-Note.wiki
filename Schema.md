@@ -48,14 +48,3 @@
 |note_id| integer| foreign key, indexed, not null|
 |created_at| datetime | not null|
 |updated_at| datetime | not null|
-
-## `Shares`
-|Column Name|Data type|Description|
-|-----------|---------|-----------|
-|id      | integer | primary key, not null    |
-|sharee_id|  integer | foreign key, indexed, not null|
-|sharer_id   |  integer | foreign key, indexed, not null|
-|note_id| integer| foreign key, indexed|
-|notebook_id| integer| foreign key, indexed|
-|created_at| datetime | not null|
-|updated_at| datetime | not null|
