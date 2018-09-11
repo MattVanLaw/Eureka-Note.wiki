@@ -9,12 +9,6 @@
         email: "ridingwiththedevil@optonline.net",
         imgUrl: "#"
       }
-      2: {
-        id: 2,
-        username: "Mary Shelley",
-        email: "frankenfine@tinder.com",
-        imgUrl: "#"
-      }
     },
     notes: {
       1: {
