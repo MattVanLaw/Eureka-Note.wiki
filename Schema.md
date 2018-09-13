@@ -27,7 +27,7 @@
 |Column Name|Data type|Description|
 |-----------|---------|-----------|
 |id      | integer | primary key, not null    |
-|title|  string | not null, unique|
+|title|  string | not null|
 |author_id| integer| foreign key, indexed, not null|
 |created_at| datetime | not null|
 |updated_at| datetime | not null|
