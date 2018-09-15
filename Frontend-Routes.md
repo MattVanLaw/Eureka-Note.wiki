@@ -3,17 +3,19 @@
   * `Splash`
 * #### `/login`
   * `SessionForm`
-* #### `/registration`
+* #### `/signup`
   * `SessionForm`
-* #### `/notes`
-  * `NoteIndex`
-    * `NoteIndexItem`
-  * `NotebookIndexItem` &mdash; first notebook
-* #### `/notebooks`
-  * `NotebookIndex`
-    * `NotebookIndexItem`
-* #### `/notebook/:id`
-  * `NoteIndexItem` &mdash; for selected notebook
+* #### `/client/notes`
+  * `Menu`
+  * `NotesIndex`
+    * NotesIndexItems`
+      * `NotesIndexItemShow` &mdash; first note, as default
+* #### `/client/notebooks`
+  * `NotebooksIndex`
+    * `NotebooksIndexItem`
+* #### `/client/notebooks/:notebookTitle/:id`
+  * `NotesIndex` &mdash; for selected notebook
+    * `NotesIndexItemShow` &mdash; first note, as default
 * #### `/tags`
   * `TagIndex`
     * `TagIndexItem`
