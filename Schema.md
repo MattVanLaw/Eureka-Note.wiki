@@ -48,3 +48,4 @@
 |note_id| integer| foreign key, indexed, not null|
 |created_at| datetime | not null|
 |updated_at| datetime | not null|
+* compound index [:tag_id, :note_id], unique: true
